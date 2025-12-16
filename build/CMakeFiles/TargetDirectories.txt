@@ -1,0 +1,3 @@
+C:/Users/mateu/OneDrive/Documentos/Automacao_Pos/build/CMakeFiles/c-example.dir
+C:/Users/mateu/OneDrive/Documentos/Automacao_Pos/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/mateu/OneDrive/Documentos/Automacao_Pos/build/CMakeFiles/ZERO_CHECK.dir
